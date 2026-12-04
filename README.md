@@ -12,16 +12,15 @@ add-on here — it is the eligibility identity for the entire free phase.
 The gate lives in the smart contract itself (`contracts/Tri333.sol`):
 
 - The contract stores the official SPACE ID Agent ID registry
-  (`0x60B9262456dE011F7d15a54CdD8c48bAaa8B022F`, an ERC-721) as
-  `agentIdRegistry`.
+(`0x60B9262456dE011F7d15a54CdD8c48bAaa8B022F`, an ERC-721) as
+`agentIdRegistry`.
 - On every free mint, the contract checks `agentIdRegistry.balanceOf(msg.sender) > 0`.
-  Wallets without an Agent ID cannot mint in the free phase — the check is
-  enforced on-chain, not by a website or an allowlist file.
+Wallets without an Agent ID cannot mint in the free phase — the check is
+enforced on-chain, not by a website or an allowlist file.
 - Each Agent ID holder may free-mint up to **2** NFTs from a free pool of
-  **2,222**. Once the free pool is fully minted, the paid phase
-  (1,111 NFTs at a flat 0.00005 BNB) unlocks automatically.
-- Result so far: **1,353 NFTs minted, all through the Agent-ID-gated free
-  phase**, with 869 free slots still open for Agent ID holders.
+**2,222**. Once the free pool is fully minted, the paid phase
+(1,111 NFTs at a flat 0.00005 BNB) unlocks automatically.
+- Result so far: **2,234 NFTs minted**. The full free pool of 2,222 was claimed entirely through the Agent-ID-gated phase, and **510 unique Agent ID addresses** interacted with the contract during the hackathon submission window. The paid phase (1,111 at 0.00005 BNB) is now open, with 12 paid mints so far.
 
 For users, a single non-transferable Agent ID becomes instant access — no
 allowlist registration, no screenshots, no manual review. For the ecosystem,
@@ -47,6 +46,5 @@ identity instead of easily farmed wallet addresses.
 - X: https://x.com/Hokiseries
 
 ## Build notes
-
 Solidity ^0.8.20, OpenZeppelin (ERC721, ERC2981, Ownable, ReentrancyGuard).
 The deployed bytecode matches this source (Sourcify exact match).
