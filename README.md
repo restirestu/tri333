@@ -43,7 +43,7 @@ identity instead of easily farmed wallet addresses.
 
 ## Links
 
-- Mint site (live): https://tri333-mint-4.netlify.app
+- Mint site (live): https://tri333-mint-5.netlify.app
 - X: https://x.com/Hokiseries
 
 ## Build notes
